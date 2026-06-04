@@ -1,0 +1,110 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+.navbar{
+  height:60px;
+  background:#0f1111;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 15px;
+}
+
+.border{
+  border:1px solid transparent;
+  padding:8px;
+}
+
+.border:hover{
+  border:1px solid white;
+}
+
+.logo{
+  background-image:url('amazon_logo.png');
+  height:50px;
+  width:100px;
+  background-size:cover;
+}
+
+.icon{
+  display:flex;
+  align-items:center;
+}
+
+.nav-search{
+  display:flex;
+}
+
+.searchselect,.searchbar,.mlogo{
+  height:40px;
+}
+
+.searchbar{
+  width:400px;
+}
+
+.hero{
+  background-image:url('https://m.media-amazon.com/images/I/71GGl3UpyOL._SX3000_.jpg');
+  height:350px;
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+}
+
+.heromsg{
+  background:white;
+  width:90%;
+  margin-bottom:25px;
+  text-align:center;
+  padding:10px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background-color: #e2e6e7;
+  padding: 20px;
+}
+
+.box {
+  width: 100%;
+  height: 400px;
+  background: white;
+  padding: 15px;
+}
+
+.box-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+.box p{
+  color:#007185;
+}
+
+.popular{
+  background:white;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:30px;
+}
+
+.image1,.image2,.image3{
+  height:180px;
+  width:190px;
+  background-size:cover;
+}
+
+.image1{background-image:url('https://m.media-amazon.com/images/I/713ywROGUoL._AC_SY400_.jpg');}
+.image2{background-image:url('https://m.media-amazon.com/images/I/819RF051TpL._AC_SY400_.jpg');}
+.image3{background-image:url('https://m.media-amazon.com/images/I/71c4gQT+73L._AC_SY400_.jpg');}
